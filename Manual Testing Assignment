@@ -1,0 +1,48 @@
+Explain different levels of Testing with examples.
+
+Testing Levels:
+1. Unit testing
+*The testing of individual components or units of code to ensure they function correctly in isolation. Developers will do the unit testing.
+*Goal is to catch bugs early at the smallest level before components are integrated with the rest of the system.
+Example: A login function that validates a password.
+
+2. Integration testing
+*It is the process of testing how different modules or components work together after they have been unit tested. Testers will do this testing.
+*Goal is to to verify that data flows correctly between modules and that their interaction is seamless.
+Example: Interaction between login page and product page.
+
+3. System testing
+*Testing the entire integrated application as a whole. Testers will do this testing.
+*Goal is to verify that the complete system meets the specified requirements.
+Example: From login to checkout.
+
+4. Acceptance testing
+*It is the the final stage of testing to ensure the system meets the business requirements and user needs.
+*This test will be done by end-users or clients.
+*Goal is to validate that the software is ready for deployment and use in the real world. 
+Example: Client test from there end and confirms software ready for delivery.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+Explain the difference between functional and non-functional testing
+      Functional Testing	                                                          Non-Functional Testing
+1. Is mainly test the features of the software.                         1. It mainly test the software quality
+2. Testing will be based on requirements                                2. Testing will be based on standards & expectations
+3. Checks what the system does	                                        3. Checks how well it works
+4. Example: Login works	                                                4. Example: Login is fast
+5. Mostly manual	                                                      5. Often tool-based
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
